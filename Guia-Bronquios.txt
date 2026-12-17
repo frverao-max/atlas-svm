@@ -1,0 +1,22 @@
+SVM   /   16 de diciembre de 2026   /   Árbol traqueobronquial
+Abre 00 VER BRONQUIOS.html en la carpeta del proyecto. El menú Bronquios de Pulmon-v3.html muestra el mismo modelo.
+
+Qué puedes hacer
+Elige un grupo lobar en el menú inferior. Un clic selecciona la pieza y el doble clic la aísla. El ojo oculta una pieza. Conjunto restaura la vista. Activa Cartílagos para reconocer los arcos traqueales, principales e intermedios. Solo TC muestra el alcance de la segmentación original. En pulmón sitúa las ramas con ambos pulmones transparentes. Respirar activa el mismo campo de desplazamiento regional de la vista general.
+La sección Cambio de escala lleva al acino, el corte, un alvéolo y la barrera. Hay generaciones pequeñas entre el árbol y el acino que no están reconstruidas. La microanatomía se abre en modelos independientes.
+
+Edición
+Abre 03 EDITAR BRONQUIOS EN VIVO en el PC. La escena 01 de Bronquios.blend tiene 30 piezas de vía aérea y 4 grupos de cartílago. Las superficies comparten las coordenadas del modelo general. Al separar piezas aparecen las secciones de las uniones. Edita la pieza en 01 y regresa a modo Objeto para actualizar el visor abierto en el mismo equipo. Guarda los cambios en Blender. El navegador conserva una vista local. Los cambios del editor no se publican automáticamente en Drive.
+La escena 02 conserva una superficie continua de referencia con 30 grupos de vértices. En 03 hay 710 tramos de ejes editables, 47 extraídos de la segmentación y 663 de diseño. Los tramos no equivalen al número de bronquios anatómicos. La escena 04 permite comparar con la luz observada. Las escenas 02, 03 y 04 son referencias independientes. Las modificaciones de una pieza en 01 no recalculan las otras escenas. La escena general de respiración del archivo Pulmones-v8.blend conserva la vía aérea original de TC.
+El GLB sirve de intercambio entre programas. La guía de colores diferencia los lóbulos. El color no representa oxigenación.
+
+Método y controles
+Se usó un único volumen axial de 631 posiciones. La columna de aire conectada a la tráquea se extrajo con un umbral de −862 UH y una expansión local delimitada. Se siguió el esqueleto de esa máscara. Las ramas distales se estimaron repartiendo puntos interiores de las cinco máscaras lobares, orientados según las referencias segmentarias. Se usaron ejes suaves y radios decrecientes. La superficie incorpora la máscara original y las prolongaciones, fusionadas antes de triangular. Los arcos cartilaginosos en C se estimaron a partir de los contornos centrales. La forma y la separación de los arcos son ilustrativas.
+Una prolongación posterior derecha producía un puente artificial y se descartó. En la superficie final unida se verificaron 295 968 vértices, 591 932 triángulos, una sola componente, dos caras por arista y característica de Euler 2. Cada una de las 30 zonas tiene continuidad por caras. El inventario identifica las piezas X198 a X231 y sus huellas. Las pruebas geométricas no certifican anatomía ni excluyen todos los cruces con arterias o venas. Se representan la forma externa de la vía y terminaciones cerradas. No se simula la luz periférica permeable ni el transporte de gas. La ramificación izquierda se ilustra con B1+2 y B7+8 agrupados. Hay variaciones individuales. El detalle distal, los calibres y los cartílagos requieren revisión. Uso docente.
+
+Referencias de esta revisión
+Frank H. Netter, Atlas de anatomía humana, 5.ª edición, láminas 196 y 197, páginas 213 y 214 del PDF local. Se consultaron para distinguir tráquea, cartílago, bronquio intermedio, língula y nomenclatura segmentaria.
+Visible Body, Atlas de anatomía humana 2026, vista Circulación pulmonar. Se revisaron capturas con y sin la capa circulatoria, selección de cartílagos secundarios derechos y orientaciones en prono y supino. Se emplearon como referencias visuales. No se extrajeron sus archivos ni se distribuyen las capturas o el libro.
+Anatomía segmentaria   https://pmc.ncbi.nlm.nih.gov/articles/PMC9431977/
+Variantes del lóbulo superior izquierdo   https://pmc.ncbi.nlm.nih.gov/articles/PMC9011284/
+Datos del proyecto   05 Desarrollo / Modelos 3D / Redes-v7 / AngioTAC-631. La serie clínica permanece local.

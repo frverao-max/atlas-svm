@@ -1,0 +1,23 @@
+VÍA DISTAL  ·  B1 DERECHO
+Simulación de ventilación mecánica    /    16 de diciembre de 2026
+
+Cómo explorar
+Abre 00 RECORRER VIA AEREA.html en la carpeta principal. Pulsa Recorrer para empezar en la tráquea. Puedes pausar, continuar o elegir una de las seis vistas. En Saco, activa Corte y desplaza el plano para entrar en la cavidad. Para ver la pared turquesa, elige Alvéolo y Aislar pared. Arrastra para girar y utiliza la rueda para acercarte. Centrar recupera el contexto. El trazado marca el trayecto seleccionado, sin simular flujo de aire.
+
+Cómo editar en Blender
+Abre Via-distal.blend. En el selector de escenas encontrarás tres vistas. Al cambiar de escala, coloca el puntero sobre la vista 3D y pulsa Inicio para encuadrar el contenido.
+01   Las 21 piezas del detalle distal se pueden ocultar, seleccionar y editar por separado. Conserva el identificador SVM_id.
+02   El árbol unido permite revisar la continuidad de toda la superficie. Es una copia fija del momento en que se creó el modelo. Si editas las piezas, hay que volver a comprobar los empalmes y reconstruir esta escena.
+03   La pared X252 está aislada. El objeto es el mismo de la primera escena.
+Para ver ediciones de las piezas en el visor del PC de origen, abre 04 EDITAR VIA DISTAL EN VIVO con el visor abierto. Guarda el trabajo en Blender. Los archivos GLB y glTF contienen el detalle distal en 21 piezas. El árbol original se conserva en Bronquios.
+
+Alcance
+Se abrió una terminación de la rama apical derecha, en X226 del modelo anterior. La nueva superficie comparte el borde con esa rama. El segmento proximal combina la referencia de la angio-TC y bifurcaciones previamente estimadas. Todo el detalle nuevo es ilustrativo. Se simplificaron las generaciones intermedias. Las demás terminaciones conservan sus cierres. La barra de escala representa la geometría creada. Las medidas distales no corresponden a mediciones de la persona estudiada.
+Se representa la superficie del espacio aéreo. El recorte permite ver su interior. La pared seleccionada es un parche de esa superficie sin espesor histológico. La barrera alveolocapilar sigue en la vista de ampliación independiente. Faltan los vasos del acino, la deformación local y la validación anatómica. Uso docente.
+
+Control de la malla continua
+653 814 vértices y 1 307 624 triángulos. Un componente conectado, sin bordes abiertos ni triángulos de área nula. Los 357 882 vértices del conjunto distal están dentro de la máscara del lóbulo superior derecho. Esta comprobación geométrica no acredita la exactitud anatómica ni descarta todas las intersecciones.
+
+Referencias de diseño
+Haefeli-Bleuer y Weibel. Morphometry of the human pulmonary acinus. 1988. https://doi.org/10.1002/ar.1092200410
+Fleischner Society. Glossary of Terms for Thoracic Imaging. 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC10902601/

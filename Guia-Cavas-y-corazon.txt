@@ -1,0 +1,21 @@
+CORAZÓN Y VENAS CAVAS   /   16 de diciembre de 2026
+
+En el proyecto abre 00 VER CORAZON Y CAVAS.html. También puedes llegar desde Cavas, Corazón o Válvulas en el atlas pulmonar.
+
+Para revisar ambas desembocaduras pulsa Ambas entradas y desplaza Corte. El plano gira con la cámara. Con Trayectos verás dos líneas a través de la pared. Un clic identifica la estructura y dos clics la aíslan. Las casillas combinan piezas y el control de opacidad actúa en la elegida. Usa Restablecer para recuperar la vista completa.
+Comparar TC superpone en turquesa las referencias venosas de la tomografía sobre el modelo violeta. La lista Referencia TC permite activar el contorno cardíaco X9. Puedes aislar una referencia para examinarla sin el modelo adaptado.
+
+Procedencia
+Se reutilizó EcoCorazón V2.3 y la segmentación previa de la angio-TC de 631 cortes. Se preservaron las versiones de partida. En la vista de trabajo hay 44 piezas y cinco referencias de la TC. Se refinaron la malla del tabique interventricular, ambos ventrículos, la aurícula izquierda y vasos de EcoCorazón, manteniendo sus límites y las válvulas originales.
+El contorno cardíaco de la angio-TC había servido para escalar el conjunto. Los ejes venosos de ambas fuentes difieren. La nueva pared de la aurícula derecha, X256, se basa en X143. Se unieron la región proximal de la cava superior X257 y la inferior X258 a las entradas del modelo cardíaco. Hacia los extremos se ajustaron las trayectorias y secciones usando las venas de la angio-TC. Las braquiocefálicas izquierda X259 y derecha X260 se distinguieron en la confluencia. Su frontera es interpretativa.
+La malla de pared se obtuvo sobre una cuadrícula de 0,43 mm, con interpolación y alisado posterior. Es una resolución de cálculo y no la resolución clínica. Las superficies de TC no se usan para medir el espesor venoso. El espesor y las transiciones son aproximaciones. Existe menor contraste en la cava inferior. La representación termina en el campo torácico y abdominal superior. El orificio lateral inferior se conserva en el sector de las tributarias hepáticas. Queda pendiente revisar y unir las venas hepáticas. La referencia anatómica para revisar la aurícula fue Imaging assessment of the right atrium, anatomy and function, European Heart Journal – Cardiovascular Imaging, https://academic.oup.com/ehjcimaging/article/23/7/867/6515395.
+
+En Blender
+01  Piezas editables, organizadas en colecciones. Selecciona un objeto y pulsa / en el teclado numérico para aislarlo.
+02  Malla continua con grupos de vértices. Es una copia fija para comprobar las uniones.
+03  Corazón derecho con dos curvas guía visibles a través de la superficie.
+04  Cinco referencias originales de la TC.
+Los archivos GLB y glTF corresponden al conjunto de la primera escena. Para ver cambios locales, abre 06 EDITAR CORAZON Y CAVAS EN VIVO con el visor abierto y vuelve al modo Objeto después de editar. Los identificadores heredados de EcoCorazón se comparten con el atlas general. La copia unida y las curvas no se regeneran automáticamente al editar las piezas. Guarda los cambios en Blender y vuelve a revisar las uniones.
+
+Alcance
+Se verificó la continuidad geométrica de las cinco piezas del retorno venoso, registrada en Control.txt. La comprobación no cubre todas las uniones cardíacas ni descarta todos los cruces entre órganos. Los extremos del campo de estudio y los ramos arteriales o venosos menores quedan truncados. Es una vista anatómica estática para docencia. No se calcularon presión, flujo, dinámica de las válvulas ni función cardíaca.

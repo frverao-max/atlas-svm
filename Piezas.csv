@@ -1,0 +1,262 @@
+﻿ID;Nombre;Fuente;Vértices;Triángulos;SHA256 · posiciones y caras
+X0;Pulmón abierto · D;AngioTAC;32266;63604;967244d4e0c4ce30af68a729bf480f774e318c5f2104c3c45fb4b07e98e119a6
+X1;Pulmón abierto · I;AngioTAC;30988;60812;58222e74475798e00659c0fe56a01e2f659bf47793081dbc037934dbfcaa9363
+X2;001 · Arterias pulmonares · por contraste;AngioTAC;173840;347692;79017b683c1a85536f8b1ca558af74b7c403b9446f3b3b749e1112a88eae3d05
+X3;002 · Luz traqueobronquial · parcial;AngioTAC;49224;98444;f766113c6ebff5bb4a16c93fc7d3e0d9ec44233dbabc79f0c9fd42a832800b42
+X4;053 · Venas pulmonares · porciones centrales;AngioTAC;27004;53996;660b4f9740d26973370177e98a23e9c7c3f8c826fc597f19eba48d7e68b6a505
+X5;059 · Braquiocefálica venosa izquierda;AngioTAC;11410;22816;b3f975d05a1540a3ddacee3915b03d30eb430883f106d497909b2dbe22974c32
+X6;060 · Braquiocefálica venosa derecha;AngioTAC;7506;15008;39cfa710ee2b056d1ec2eb69f8ef6e90d53f62efc2bbfa99acb76947f4a4f8fc
+X7;062 · Vena cava superior;AngioTAC;16258;32512;d923db397ca795a0d32c66861aee0e79cc852f6aeb31bcaf853ec1b5687eb961
+X8;063 · Vena cava inferior;AngioTAC;25832;51660;294e9ca93b2bf5b3903a3937264de04cdbf96857bfa59ef279555869db2c1a1c
+X9;051 · Corazón · contorno;AngioTAC;173703;347406;127d0616d4da42d047678616a1f61d84819b5e1345be73f9d4c310b8c31f6c21
+X10;052 · Aorta;AngioTAC;65196;130388;35fd694f907aeb3e58c23dd36cec4fbd4c35679d685c665cd0314a8bf0381fb1
+X11;054 · Tronco braquiocefálico;AngioTAC;3774;7544;ebf21e98987b3f73c23b502e1f212be801ab6db58b5c63e4aa7b30a2692e289a
+X12;055 · Subclavia derecha;AngioTAC;2584;5164;e6f166d92cf412076a25526a981743e0cfbbe8a2df22e75cf1a477b93cb8dec7
+X13;056 · Subclavia izquierda;AngioTAC;9834;19664;97550c52a2dc62d5db72d10e977a1d983ea5af7df763fb9d62a735283d7803ac
+X14;057 · Carótida común derecha;AngioTAC;242;480;0d3c7e4978faa7ff6c54fa2f08885fd8059abb9c24733cc364f92032fe927456
+X15;058 · Carótida común izquierda;AngioTAC;2764;5524;2362a39e0bdead37b1452bb2c058f3397ddab0a24be8adb77085de2e481a543a
+X16;061 · Orejuela izquierda;AngioTAC;3678;7352;b2dd9b17bddef0e0503e78f42ec6aa134da7ea29c4321c6aeaf1f71e27543a19
+X17;010 · Lóbulo superior izquierdo;AngioTAC;61210;122416;6ec7880d0b103c41626bbc1cb5789366eb010626fe5a224d5690111bcda007df
+X18;011 · Lóbulo inferior izquierdo;AngioTAC;43399;86798;fad813f2d54161aef4832e5d7ace29e2a1e1977787e1d8153348fe55a2cd27b8
+X19;012 · Lóbulo superior derecho;AngioTAC;43818;87632;708ce16dcd11aad44c59ee0ce84083cc89eae63984bb9053e77f273d3a2375c4
+X20;013 · Lóbulo medio derecho;AngioTAC;31006;62008;9fbb001726c0e3a13cf96d8c9ef0f4f8f026ab28bd2fd2e14ae47fed6530a43a
+X21;014 · Lóbulo inferior derecho;AngioTAC;42338;84680;c8882eb5c5452dc29e763ae15b24a8c7e64d63d5e71cb9ceb88dfcd8a3cb9a1c
+X22;003 · Pulmón derecho · contorno;AngioTAC;67574;135144;6e26693173ddac57309a37b2835b582d9b6bdddb79af60d261d403b5210c0459
+X23;004 · Pulmón izquierdo · contorno;AngioTAC;69586;139168;6f9bd84405025ebf345bda820eab33e69f0db8f4aa7aa01dd81feb529aa75a77
+X24;116 · Esternón;AngioTAC;10220;20436;3e2df3ee0184591f65e0d69d00a9c299e9a52fb955c3bcdb2b70bb5b61cd0c2c
+X25;117 · Cartílagos costales;AngioTAC;36494;72972;decbfd91bc8e118123f6dc6e95d45d6561dda7d88db71a1259adea481c766644
+X26;092 · Costilla 01 · izquierda;AngioTAC;3732;7460;2dfe4e36911bd5920665f9a0a5a3aa7bf8156ad16d776453ff249032625ad454
+X27;104 · Costilla 01 · derecha;AngioTAC;3710;7412;4daf257c2b01246ac158cb352a8ee7c0b0e382ef987d272207ad0dfb4b5e9270
+X28;093 · Costilla 02 · izquierda;AngioTAC;4772;9548;f76de047183d9de160353898aa5f8c06096ba12e69c97a1438b2ab99dfb61400
+X29;105 · Costilla 02 · derecha;AngioTAC;5197;10410;52c848a72ccab7528a2ae74be0ab7e86236efebce280b4c96f70a89c6004ce96
+X30;094 · Costilla 03 · izquierda;AngioTAC;6162;12324;9d62b14f4212d9665cea2803465840bf753af50c1f7643d28d1cae5c465c89af
+X31;106 · Costilla 03 · derecha;AngioTAC;5892;11780;604760a43516036d9f94d00139ace9fe41c3dcfe893566aaa5d5564423a3197b
+X32;095 · Costilla 04 · izquierda;AngioTAC;6470;12936;5b2848cf5b7aa06321f14a95c02d733890046e1b18077bb122e741de78942446
+X33;107 · Costilla 04 · derecha;AngioTAC;6562;13124;808e7a40fd2a2eb07a11890bc44ad8d276f1fbfa7ec01f8f1ca70d929a649710
+X34;096 · Costilla 05 · izquierda;AngioTAC;6596;13188;f7a395dc5d0184fa30775267ea79e72e3502b283e743ad567a83ffcd5e2f8b6e
+X35;108 · Costilla 05 · derecha;AngioTAC;6790;13576;5ed7cb76e6c5e79b4953582b277512c8bb2c1055f61383a625a46eef4634c650
+X36;097 · Costilla 06 · izquierda;AngioTAC;7180;14356;c94b9963d1d3ac74445c074d8a7d81e713bfc6038648e279db46972bbd3e8549
+X37;109 · Costilla 06 · derecha;AngioTAC;7338;14672;fdc094f5e0a9bca1b932306e44b23c864c11c8f8978d83a86a2cefb5338f1aca
+X38;098 · Costilla 07 · izquierda;AngioTAC;7330;14656;f6cb70ae29a4c9346b97afd2c18f44b45cefd83785a25b138b820e7aa08dcc11
+X39;110 · Costilla 07 · derecha;AngioTAC;7650;15296;8bdd3e05e663c990421fd5f1cb87aea7db1217fe3b3265133d56a187eef3d4dd
+X40;099 · Costilla 08 · izquierda;AngioTAC;6346;12688;cc459dc586adbf0b942edd690e8873739596291408d9b66cb10b654728c4ab2b
+X41;111 · Costilla 08 · derecha;AngioTAC;6932;13860;79388e3bb686005d8fa477c2a2b3274dbb3e54c34e1f05e13855f52fb47f7705
+X42;100 · Costilla 09 · izquierda;AngioTAC;5284;10564;bfc0f3763f650d5d48b6cc1a6dfa4782b2c361a18413fde912e2e27e40e8e3d3
+X43;112 · Costilla 09 · derecha;AngioTAC;6236;12468;c99714810c8f86f3d9b7512e109d31b23477d711679c63fbce8aa1c24f995635
+X44;101 · Costilla 10 · izquierda;AngioTAC;3872;7740;bb6560666ef65b9d94bbbd80ade323a88b9681a9ebba7d921903dfd83d735e80
+X45;113 · Costilla 10 · derecha;AngioTAC;4560;9116;304a27d5809ef57bbe28b8e43eea2597fda8137449d73db0c8f2f0575e92f740
+X46;102 · Costilla 11 · izquierda;AngioTAC;2276;4548;a9737d90f2072d61b4ee113da3718ddc31682ff9445d4ef9e3de6e0a92995df7
+X47;114 · Costilla 11 · derecha;AngioTAC;2838;5672;3827b801277426029490f497a342e2e60dfcd035f95c1e2e78e1eb46d0c2efb9
+X48;103 · Costilla 12 · izquierda;AngioTAC;1142;2280;7489ac4f04df3be29bd7ad2844a594e740a38fb3872eef7524bd9d6e5309f32c
+X49;115 · Costilla 12 · derecha;AngioTAC;1116;2228;8fcce6324b857266e024a88ce77cb5fb322ad699c3dcc12735e2a2931352325d
+X50;071 · Escápula izquierda;AngioTAC;24652;49304;cee2a79c5ccb3015ac3861f69632128f17dbb184fe452c9688025cc9885cbee7
+X51;072 · Escápula derecha;AngioTAC;23792;47580;3538ad948786b135afab298da5d62d54dd17fb701f37f03b50c1c3f7b0c3bd39
+X52;073 · Clavícula izquierda;AngioTAC;5292;10580;5edbfa6e05190367048114bbe0b9e63bf3d054a77255f1ca4522aa5ceb196c2d
+X53;074 · Clavícula derecha;AngioTAC;4764;9524;febb0a79df183a430b6ece66b469c38f254255cee14c5f095cca6e0c95e5a13f
+X54;043 · Vértebra T01;AngioTAC;3916;7832;d08055a680729582dc5e0c3d41c3ee56780e737a8e918c689c0db013177078a3
+X55;042 · Vértebra T02;AngioTAC;5162;10324;cda8bfafd7a39b7e43fdd9c3925bf2753aa5e4e3d45c46696988fe0d558fd802
+X56;041 · Vértebra T03;AngioTAC;4950;9900;a1debcdcf37f134c8ad43e5600dd8c63a5708f4956b8a5716ec41ca579fd1429
+X57;040 · Vértebra T04;AngioTAC;5052;10104;aaf3af8082cfd995e78b57467adb9713477cd72bc80b03206cecc18669728a03
+X58;039 · Vértebra T05;AngioTAC;5358;10716;01bd30fd91fbfe2c6eca8c211726d427df32aea8aad8a781b5002fe0e0f41abb
+X59;038 · Vértebra T06;AngioTAC;5406;10812;f9f4dceb7f7d2b2431dfb492e901dd2118697bccc2182b4644c10facdbc6c97d
+X60;037 · Vértebra T07;AngioTAC;5410;10820;a19d5875146f350e97a9190b88c41cbb43a08caa84f6f2e111fba49745a6edf9
+X61;036 · Vértebra T08;AngioTAC;5842;11684;6c2a5f1acb5b0d528283e0d0867b4e2d5134d6d5928147f194a4261efcf20b75
+X62;035 · Vértebra T09;AngioTAC;5696;11392;dc1a7c24a961002a513da53fc6bb4591081000a20485206d83e7f17448bf3e52
+X63;034 · Vértebra T10;AngioTAC;6038;12076;9308b43f2c78d6c939ac2519ffcf46531805c49e7ad99bc03f9fb3ff00bfd568
+X64;033 · Vértebra T11;AngioTAC;6112;12224;229f611f19d87eb46e8b39b48175f248101aa32ef5ec3bc93e14c7878d99e01e
+X65;032 · Vértebra T12;AngioTAC;6818;13636;ccff823c4819648930a637aa8cd50c0b13627f8404ef144daf232299972f833f
+X66;044 · Vértebra C7;AngioTAC;410;816;f124aa1577e0f7cc235bee3d093896e3f75576e394407f1c7d25f9dfa6bac10e
+X67;031 · Vértebra L1;AngioTAC;6570;13140;88e98247a002ae5a722c570a3360c2cc3a31b6a00422210ee7367fb6378e61a9
+X68;015 · Esófago;AngioTAC;27764;55524;9a0618ef87eed8b51bacafa5ff4dd48583a717bcdddf4de6976bd91045891c74
+X69;017 · Tiroides;AngioTAC;8782;17560;17395bb1f5440ea1aafc56a1a8b2a877ad4abb97e0745f416afb14547ded2a55
+X70;079 · Médula espinal;AngioTAC;9336;18668;cff7842a7a66145d5d4f5230a96be67c9b4a9610d105115c2856a764fe2b2c65
+X71;086 · Paravertebrales izquierdos;AngioTAC;26202;52400;8f3210389293e1cdc6f650d77d5416026113f7de8cd74fe6597c37ab8af1537f
+X72;087 · Paravertebrales derechos;AngioTAC;25992;51980;ab0f61d90726168e66905eb98795076ace227dad1d1b99ccf59de8d9d9c6d0b4
+X73;CF01 Tabique interventricular;Redes y corazón del atlas;7783;15566;a6701ee0720a8a2851d6cef478fc758db4eb168b9380d635505bb2c8e0ddbd49
+X74;CF02 Aurícula cardíaca · I;Redes y corazón del atlas;4729;9175;9df68f456dc401de829b0fa4aa67ede10bc76b3ace59bee978710ab531ff055e
+X75;CF03 Ventrículo · I;Redes y corazón del atlas;4913;9822;e81f844835d93a8159a258b343648117d18170e99289a796f60c0548abd77db8
+X76;CF04 Aurícula cardíaca · D;Redes y corazón del atlas;4680;9368;6b3bfb2101fe28aeb1071661600c1cbc0305709ef7b46e8e9a5a9da4717d687d
+X77;CF05 Ventrículo · D;Redes y corazón del atlas;8653;17222;732a0940a6d9f80d111894eef413b6c8534e5baa8274fab575058ba8a2c57cd2
+X78;CF06 Músculo papilar anterior;Redes y corazón del atlas;376;709;2f7ef4ea07bf7bc5f0a66fb110091c61a25a04d8a68ee5c3337dd7670c8bcd53
+X79;CF07 Músculo papilar anterolateral;Redes y corazón del atlas;1504;3004;62d69223e6718cee60a4306fed27b2c2cff192d6edf4d3978be596eb858315d4
+X80;CF08 Músculo papilar medial;Redes y corazón del atlas;50;82;3f720d866c56348ed8c29b35f85f333fcb0c80ac9a4704bdd5c79867c4ca334a
+X81;CF09 Músculo papilar posterior;Redes y corazón del atlas;46;76;a5207ba9a391d5ecf0ccd5d7175d908c172e731b3cf347e68b12814cda83408f
+X82;CF10 Músculo papilar posteromedial;Redes y corazón del atlas;783;1562;95eb0649b4c0a2324c24cdb93f7f1cfd567b50ea52ba0be9f4673906f10bf96e
+X83;CF11 Válvula aórtica;Redes y corazón del atlas;2110;4136;0c10e85d86b3b89dd53d2061cf912e3b527ac16543bd3e11c097220d0f6784e6
+X84;CF12 Válvula pulmonar;Redes y corazón del atlas;913;1764;65f9cb90472cf26256d62ae3936750fb02d38749b67801ad265d114c87c91c25
+X85;CF13 Válvula mitral;Redes y corazón del atlas;1030;1966;b87493a2f22ebc5d749f4fbd8c31ebf171d5466e45e70a970907e86aab3fc13f
+X86;CF14 Válvula tricúspide;Redes y corazón del atlas;5990;11462;afae2df3f121661102c23d5fdde2fd457ae8585052e3013c60b2b2ba1adec945
+X87;Árbol bronquial y tráquea;Redes y corazón del atlas;258094;516184;216b25cb5b5b9d7fe421f6eff830bf9f0738be9bc3debcefd8121e460f5d5482
+X88;01 · Tronco y arterias pulmonares;Redes y corazón del atlas;378912;757820;6dbff3d43523ab5f8156a584adaa6254860b7942bc78e2421f947180e2fbdc97
+X89;02 · Vena superior derecha;Redes y corazón del atlas;94324;188644;206e960b4f79648efc1a7e28696a1a32fcb6545aa12eae4a3286a8234e9b9998
+X90;03 · Vena inferior derecha;Redes y corazón del atlas;93024;186044;15d1ee058bd7be0a51d25a64f0a53948897811f611a6356be3d6eb664ff77b32
+X91;04 · Vena superior izquierda;Redes y corazón del atlas;93012;186020;1f5e117608c802441cd07599e091414c3e29c1bc271eb9500a4129bcf4f07141
+X92;05 · Vena inferior izquierda;Redes y corazón del atlas;84900;169796;c7c15592dd20e2a12d49c3d2501c38bd8481b15ff1e46bc56911267eafcf301f
+X93;PF56 B8 Basal anterior · D;Atlas ajustado;441;834;37993e7b553853aa58eb2452871df9ce95bf5349aa31633f5eea06bc93593415
+X94;PF55 B1 Apical · D;Atlas ajustado;677;1270;98f58fadc4ca4623295d3483e7af04b75624c2aef9518251b804a8568a61d7dc
+X95;PF54 B6 Superior · D;Atlas ajustado;377;708;a7c47e747b3a1da6074fcd2604342ea7ee418b270010af827c73a2a74045de9b
+X96;PF53 B2 Posterior · D;Atlas ajustado;442;832;106074b9f74a0b2014509adcbda04ec43e3aeb80f2a7bf7ef7798dc887d6193a
+X97;PF52 B10 Basal posterior · D;Atlas ajustado;279;522;7d9e41c5b47b7a62605adbc0d1be87e8ebdf72be4f529957605d4c8cba529d5e
+X98;PF51 B7 Basal medial · D;Atlas ajustado;259;474;0c9f5ed2e02f54e8fecda436a3e673ea4c18288d08c05f1671c15db776f3a99a
+X99;PF50 B5 Medial · D;Atlas ajustado;327;612;eb5daf00ab3729792b14d9147d1bc26445ab761f366f6a1bc3c5a059e73e8839
+X100;PF49 B4 Lateral · D;Atlas ajustado;251;458;649f623f021c89e25dad1619c2b908910c33c53af0eb8e8fa38d66883510b343
+X101;PF48 B9 Basal lateral · D;Atlas ajustado;204;376;8784a0401e5d0bc076cbe84547ae4988a1fe7873b15ad33e09ca0c24486e0485
+X102;PF47 B3 Anterior · D;Atlas ajustado;629;1197;e2e0bac011efad34cec2b96a0bd0f3591c7b741ad38e49f152ddfb39bc61cb4d
+X103;PF46 Bronquio inferior lobar · D;Atlas ajustado;399;692;dcc9303b7978ae555a94ce318a50e3b68bb01b068307069427322b21930dab5b
+X104;PF45 Bronquio superior lobar · D;Atlas ajustado;141;224;b17a8776e8c9d9f71e1aeeb4c1e033b5b09b525f6bd73658ec3110a1fa62f37d
+X105;PF44 Bronquio medio lobar · D;Atlas ajustado;153;262;62be7e9969270a397237e1ae1c472b117ce7a6b2b50b77ea2a3e8a018be9a9d4
+X106;PF41 B5 Lingular inferior · I;Atlas ajustado;580;1055;74ad59a214be62f1d26f220e37bf613d6339be5d37c2ecd577c94b6f1a6578c2
+X107;PF40 B9 Basal lateral · I;Atlas ajustado;274;510;e6985b5b7bdd5cc8f51f9fd570a352e6739180755cd479843004ba39c617163e
+X108;PF39 B2 Posterior · I;Atlas ajustado;356;666;4d7c59131064a32e28138ecc07bdf97bdc3872044c6af9bd7196daff0a69d79a
+X109;PF38 B3 Anterior · I;Atlas ajustado;289;530;ba4a5d48d64354f4ffc21cb1337d859e4d790e9217c03596499c0b7de17b4622
+X110;PF37 B6 Superior · I;Atlas ajustado;329;610;922bfec93f51eadc546b08187cbef70909b9371bed734ba555563147b6d62d93
+X111;PF36 B7 Basal medial · I;Atlas ajustado;206;377;4ef7229d8589d51280ae29f4af81a01ca49efc5f48ad9e495bc4d2668371dfe9
+X112;PF35 B10 Basal posterior · I;Atlas ajustado;404;750;712e706f44f5b16042d2aee4b04147ad9a06ce464052bc510ad7301c7336508a
+X113;PF34 B1 Apical · I;Atlas ajustado;152;270;c419277e318899ae2aa4b40775b6ae90f4a6844a12fa26435ce2f52224d2eaef
+X114;PF33 B4 Lingular superior · I;Atlas ajustado;558;1052;72a2673e3d4662689297fc840f58a1bbe54bf43ea7437ee1f4547bec36086a29
+X115;PF32 B8 Basal anterior · I;Atlas ajustado;215;395;0a1a149440a8c862bbd43b22114f0bcb9989368dd107e4ca9ecdf5c7e5d61a92
+X116;PF31 Bronquio inferior lobar · I;Atlas ajustado;323;558;1cbfef9a1848addaf13473eccaafaa46ebf30261e507a125928217e915b1f029
+X117;PF30 Bronquio superior lobar · I;Atlas ajustado;230;385;7a85e185f6cac1024c2fd3ebfa9194244eb73f70e88c565891bcc45b65d942fb
+X118;PF26 S2 Posterior · D;Atlas ajustado;656;1224;aebc27e18c437b8fafd7511978f2f3cded15618ef727156f47b9f409021492b0
+X119;PF25 S1 Apical · D;Atlas ajustado;625;1176;340b59d79ceb0ad7ce092fe892cd9bdadc790ac16cc6f9302e86f0b579401b9b
+X120;PF24 S3 Anterior · D;Atlas ajustado;1425;2744;b8470d2e5b62f35bff45f5a3fc515fe50483167478cad394e18d7ad395198df9
+X121;PF22 S4 Lateral · D;Atlas ajustado;612;1134;b51181bdb7dfbd79a3181ff8a95f32b0793b8cc538968c4a4c9a7df7494a4e90
+X122;PF21 S5 Medial · D;Atlas ajustado;1024;1950;2b9351cb2669df7665ab51cb8d034edae234daebc0e02e8d319e448900a9f434
+X123;PF19 S6 Superior · D;Atlas ajustado;1131;2158;9fe077cad58a11c7f778ecd685fa6bcee434460e01f509d7aa50e4473e6d79c1
+X124;PF18 S9 Basal lateral · D;Atlas ajustado;450;784;2a4c36dcc4f098af50fb8d40e49594a8fb7e9e0766e946a042069dc481610f4c
+X125;PF17 S8 Basal anterior · D;Atlas ajustado;1164;2202;fdae7f19354f5a43bf16a60f31bc93745cdec95986a7df29e9542c7342950e47
+X126;PF16 S10 Basal posterior · D;Atlas ajustado;852;1602;c5cbb55103335dd64188e45a9bba86ab3286de2537d87b7f8e945e8d2b1c0521
+X127;PF15 S7 Basal medial · D;Atlas ajustado;250;434;054e68b9106c657029bd6e0ef9965e52642928c6677b39b453c6971710f46576
+X128;PF12 S7 Basal medial · I;Atlas ajustado;933;1741;1627ce20d75259f7978f0036a18928a79208e231cb783b78beae0bf31b15c8ff
+X129;PF11 S9 Basal lateral · I;Atlas ajustado;350;616;8e0e97014d1b87ce98fcd035d31ca8d10127c7a24957b79684e459a1d986f096
+X130;PF10 S8 Basal anterior · I;Atlas ajustado;356;606;20bf8fe6e8381edde5b08bb1502cdea91e43a3c045b89f0e135bb6b2f69b8635
+X131;PF09 S10 Basal posterior · I;Atlas ajustado;883;1674;c5e56c102944ae1c2a147eac49b691211a72a8037d2f3fe4e7a6946bbe431788
+X132;PF08 S6 Superior · I;Atlas ajustado;721;1359;fe28d72a8ab69b5cef93a0957f56f63b7ecc2e6ef663580f20b70086fa50341e
+X133;PF07 S5 Lingular inferior · I;Atlas ajustado;614;1142;4670395de6c2df2297b2a517b099df38b9ac315873d9bb8878441f894df5405c
+X134;PF06 S2 Posterior · I;Atlas ajustado;553;1028;58875c40726b52a7728f765d083686129199dd8455517417d8712e9c578fe890
+X135;PF05 S1 Apical · I;Atlas ajustado;268;458;5cf7cfbffecda5c1df4e356f0ba3f9401465f397e7b401dade61e7cd4b269714
+X136;PF04 S3 Anterior · I;Atlas ajustado;588;1024;0459b9f69a0db511aad35bc60a6f719bbc0afa52099fd06ca36dba056428d350
+X137;PF03 S4 Lingular superior · I;Atlas ajustado;738;1312;bc8f8b2c695866678ff54392d5974cd93ca9e5b5e0b63a130a23bef03008cb46
+X138;Acino ilustrativo · bronquiolos y sacos;Acino;158952;317972;390117d1f046eb0e113b4221b3c2dd3ae62a846d0ad48b8f335e5ce805c289e2
+X139;Acino ilustrativo · sección para estudio;Acino en corte;158626;317300;f12c1d2378d632ef7053d6f543279d2fdbe744c990e8b01294f3276479ae1304
+X140;Tabique interventricular;EcoCorazón V2.3;2957;5914;06d6b9a893869b7f311aabfcef2ae243c1852dd57bba7383dfb515c2a80e1894
+X141;Aurícula izquierda;EcoCorazón V2.3;11253;22134;09975f63151fc8567601381cd3068ac32062072e6772ff5e488a9984c2f93acd
+X142;Ventrículo izquierdo;EcoCorazón V2.3;13396;26832;2b18568369eacd47494855a8025bb78dec053efdf5c787a7f5d0823d3c370ba2
+X143;Aurícula derecha;EcoCorazón V2.3;12576;25160;3c55796597719ac1d16058955689f40aa80a3d842531d7b590521496d342bad9
+X144;Ventrículo derecho;EcoCorazón V2.3;23863;47774;7b3873911e1bd6a726f151642aa114b217b03e84ad1288b1c1e7a32372f228b8
+X145;Papilar anterior;EcoCorazón V2.3;376;709;fa123e0c880fc7d0ea5e02cecc3c0420bb761c5e6281932598875e73bc5f5b22
+X146;Papilar anterolateral;EcoCorazón V2.3;572;1140;54a6a34856c197ec33c563f00dd97bbc6f5e2d0f6c4f5756f68425a587d27014
+X147;Papilar septal;EcoCorazón V2.3;50;82;76f398d2559d2758d33aeefa81545c3c295b74480b7b31eedde2afa52549339f
+X148;Papilar posterior derecho;EcoCorazón V2.3;46;76;2dad76ccc50d3af292265c8d6f37de3803c7fa8e9202d74610d0bb584a4dd9ee
+X149;Papilar posteromedial;EcoCorazón V2.3;783;1562;b8cef2354f2d9e482c326cff15f208a972f575a1a1b8798bb8214bb5028a8141
+X150;Válvula aórtica;EcoCorazón V2.3;7330;14628;5ecd58897b59bdc5140ac4f2acb7b6378d0f0ba1fdc27aae65f482feed735c9b
+X151;Válvula pulmonar;EcoCorazón V2.3;7330;14628;e52edcf43619c3f46731e1a3de401e52d7f44fe288b4da7f407d41127dcb328e
+X152;Válvula mitral;EcoCorazón V2.3;5790;11432;3eb26f84e944f394b7ae4dbdf5647cfc2ba44e8ba740380ea900b7df30efe3f2
+X153;Válvula tricúspide;EcoCorazón V2.3;7960;15708;15150cadfd06cb634acb8d96c79519711bcf5a31d5acf61befa3f6461a148617
+X154;Vena pulmonar izquierda superior;EcoCorazón V2.3;429;804;7b24c6fc688a7d9db939da598eefee018e882233b9e8881d18e56839d6947ac0
+X155;Vena pulmonar derecha inferior;EcoCorazón V2.3;822;1596;54609a8f7617651dc9a5096b7e91d5309e7b29703aa43ddb5cedf30d5712ace2
+X156;Vena pulmonar derecha superior;EcoCorazón V2.3;443;839;80736d18e176ec7c06e52204050e2c67099b9ac1f0969698bf1dc47b36697c47
+X157;Vena pulmonar izquierda inferior;EcoCorazón V2.3;376;719;a6e084efb5f66aa3b6feadd9b866d69ea5db5013817f76601f3fb0b6b196c055
+X158;Vena cava superior;EcoCorazón V2.3;799;1510;82b190f74ab463084996a7b3e7d0c00948f1d3aa62d6638359336c99a90eee71
+X159;Vena cava inferior;EcoCorazón V2.3;714;1372;2612a79fe554c8d9753e395ccdf6d39176b1b20e660d3cbb447a26659e3b0f0e
+X160;Arteria pulmonar izquierda;EcoCorazón V2.3;586;1119;ddbe5a56d386a13ded27631bbc163fea718a9c857575ff5ca48ba609eccd9955
+X161;Tronco pulmonar;EcoCorazón V2.3;529;893;5ed72236ec09f2680876571971432b254b46a2100964a81740caf0d38035d636
+X162;Arteria pulmonar derecha;EcoCorazón V2.3;604;1161;8fa519e6c96b78261416f1dfc3a69fec9ba536c8642f6c966e2cdb7cc0fe7bb2
+X163;Arco aórtico;EcoCorazón V2.3;1298;2315;cbed78e79099c2228a084d7a6a514b90db46545eb65b18be0d4c333de35a0458
+X164;Aorta ascendente;EcoCorazón V2.3;1091;2030;bd2d2f647e9407def8e68c67d5f74144ca3311f6d0b31fe5ae06f9dfe2e0957c
+X165;Aorta descendente torácica;EcoCorazón V2.3;1178;2280;83554f860e84d4af9ced9636dd8189322dac4094f70b5c48765b9443b240eeee
+X166;Arteria renal derecha;EcoCorazón V2.3;616;1215;b1e64ebac2708ced771bdf312bf1b47a80e736dee652b91361052063a19f8afd
+X167;Arteria renal izquierda;EcoCorazón V2.3;1107;2177;fb620599e16a79dadea54615930bb042929415618d79265f3a9faa852b0c1436
+X168;Vena renal izquierda;EcoCorazón V2.3;625;1101;949fd4da255b3729e099f944b6746152b0f631b8fa3c24a76766871a0a42ed19
+X169;Vena renal derecha;EcoCorazón V2.3;593;1072;d12335a44992b29ae3e22960a3e1557531eec3a85379d604d5f0269aebf3391b
+X170;Vena hepática media;EcoCorazón V2.3;433;824;7345bfedab9046d5e2ab405489074c06bc06271353967e0192ec1729b28f87c3
+X171;Vena hepática izquierda;EcoCorazón V2.3;346;650;da1a7a70a2affb6ef286cfac9c743543fb6efe845172e030961765e73a66a02b
+X172;Vena hepática derecha;EcoCorazón V2.3;540;1044;066b6f5b36d0526af4ce62e644d3f88ab68e1bbea6672d717fef5908a4903c60
+X173;Seno coronario;EcoCorazón V2.3;1221;2291;a9c05c6cbb56d56df13d08a17dec86ea8bcf70652f61b2b179ad4ccf86946edc
+X174;Vena cardíaca mayor;EcoCorazón V2.3;1316;2607;f7b9ac51696ff33e23e028033cdd228412c634c5975fb2e851b668f2a6e4828b
+X175;Vena cardíaca media;EcoCorazón V2.3;696;1374;08187c6bb3c7ddbb5dc5d9f1c43c50c7442546edb58ba923fb756148a109f4e3
+X176;Vena cardíaca menor;EcoCorazón V2.3;924;1822;ec4f3f10fadfb1bb37e35eb3faadaaf55d28f66663a943435fa8393fa4bee17a
+X177;Vena cava inferior · tramo distal;EcoCorazón V2.3;2165;4129;20fe022a9f7038f4d535f17d59f379aae7f3c59c8fff1f04706b539b9734c4df
+X178;Descendente anterior;EcoCorazón V2.3;629;1227;3ecb6a8e752813dd96e20f94611bdad0a6864574d059526f1806772bf1488231
+X179;Arteria circunfleja;EcoCorazón V2.3;760;1482;5b6d4c343318cc395b8ebafd977b076d9f21ff0ff617b166c5443e3697856181
+X180;Rama diagonal;EcoCorazón V2.3;598;1180;a307f36529dd50f737e7e44617059d53a094f9726dc796003d2d3c4e5cce476e
+X181;Tronco coronario izquierdo;EcoCorazón V2.3;335;626;e195643e55ccb584fe1db99393e6ed599bf608d8d40870257c46701431e5a8df
+X182;Rama marginal izquierda;EcoCorazón V2.3;551;1084;97b64473290c88f8af678b44a7a367fed4514dd438f21ced741e105eea31d8bf
+X183;Descendente posterior · rama de la circunfleja;EcoCorazón V2.3;476;927;12d77856e82f10fc79e913cf95a551fd39cb08841ebec9d2b25153cf97abb7bc
+X184;Rama ventricular izquierda posterior;EcoCorazón V2.3;819;1620;95e691d8f9b548363100c525c75bc05039be9e0ea8c98cf48fd1f305e43497e3
+X185;Arteria coronaria derecha;EcoCorazón V2.3;1060;2068;2e0352fb53014da418198d8f9c4a97c5440f27c09a6acda29e138d772c801030
+X186;Rama marginal derecha;EcoCorazón V2.3;828;1636;d048c996a7b4f00424fe42751b2c123f16dc73f49dbba798b286d1c3cfe25b2e
+X187;Aorta descendente · tramo distal;EcoCorazón V2.3;1592;3012;753500330910525d1b6d7e65f3dfc42a545b3f7eaf89be74c79a2af02b43042b
+X188;Carótida común izquierda · proximal;EcoCorazón V2.3;360;684;8fa586dedebcd397e9b5432b326df962760810ffbb20b77a6c348c105acee1f5
+X189;Carótida común izquierda · distal;EcoCorazón V2.3;519;1002;f87f3990ba08758f0d4c9a578004db00c0c15b0cf72f2e3f943a1b3ad367b53d
+X190;Subclavia izquierda · proximal;EcoCorazón V2.3;676;1216;346807c40d46fd29f30d9db4df6e0233b9672f1aac82263167b2453b15e2d78e
+X191;Subclavia izquierda · distal;EcoCorazón V2.3;534;1020;f32ffad8a7ed0a27d22db9da063d405c38ec6577ebc72d8d5e0cedecaf6d6845
+X192;Tronco braquiocefálico · distal;EcoCorazón V2.3;654;1276;89c9f795a7342a6bc7efcbd7d577f0d39849aef86723ea97a77ad6265af3c6c8
+X193;Tronco braquiocefálico · proximal;EcoCorazón V2.3;383;684;76aa5830b4c29b62cdc4be71aea1e3909798717c285cb2cf307fb39a0fda5c4a
+X194;Parrilla costal · reconstrucción desde fotografías;Parrilla fotográfica;192076;383516;ccabfa54c46bf637a75e2dde1f2959c761edc7fd185b6e8cf264d785da445cb9
+X195;Hígado · EcoCorazón;EcoCorazón · hígado;18181;35898;46c8161f9d649a65ede0b8ef6a5a654ba5c34d3f3e1c42aa51a636d062a5f6c3
+X196;Cúpula derecha del diafragma;Superficie estimada;3809;7504;5a476d0c3d53a6753f3535836b138582a20c93e8bcd9c3b4db49f616a83ee534
+X197;Cúpula izquierda del diafragma;Superficie estimada;3809;7504;b3808583b085682b6bb26607194c9319cbd7b3ef996c4488808d650b034a3451
+X198;Tráquea;TC y modelo anatómico;22152;44128;159119a517d4995ee73ef28883e4f363986f7a8a802d6d496e50e3788ac71add
+X199;Bronquio principal derecho;TC y modelo anatómico;4603;8921;3d7b000bf0bbb55a5381d9bc6c9426d72b16dc9d6cd75e78fa06de8e98928b1b
+X200;Bronquio intermedio;TC y modelo anatómico;4139;8058;fe9fd0008c660cd31780b6e9b0d7500594ff32a6525b9d3b1f2786de21076e79
+X201;Lobar medio derecho;TC y modelo anatómico;1564;3005;1344f4b626980ee30209676560556d90d8b8a663eb551066e06fffe5d98c6e5c
+X202;B5 medial derecho;TC y modelo anatómico;12249;24457;0757ffd1a04f8e8085e9fcbe10a6ab99a17eb16c9c3a2c697eec7eeddbfa7f3a
+X203;B4 lateral derecho;TC y modelo anatómico;12930;25815;371e765b3e2044f91d7687ae1a0484487e7033e52719d6fa5b101df44dcb0c21
+X204;Lobar inferior derecho;TC y modelo anatómico;900;1654;a19c177862fddbe05e3a381deaabbf8a715bc8747978708371251f105e483b52
+X205;Tronco basal derecho;TC y modelo anatómico;871;1636;75bb0add78e57513a709669329ff77299614c4f12b9843d53747a3e853c9213d
+X206;B9 basal lateral derecho;TC y modelo anatómico;6587;13114;346eb35a732548f57a0ce688cbb3b2585c01040d80a9e97fc7e40588291f663e
+X207;B10 basal posterior derecho;TC y modelo anatómico;10805;21555;4569a4ba6a33ad17a5e5ab92956a5d60aebcb883cad072a7db08ad9d2ae0f861
+X208;B7 basal medial derecho;TC y modelo anatómico;10007;19955;574aac1da5b30acdcddbd26908d5c8c3da0af7ed71dc08e5ca22cf928a0fde95
+X209;B6 superior derecho;TC y modelo anatómico;11829;23584;69ec64b32411b2e5b91bba61fc608a92691e08781737977cdb792d60fb7d2c84
+X210;Lobar superior derecho;TC y modelo anatómico;1875;3522;7f4ff5d8130834fe39258e403e714f1d8faf4ed4d00e3de8b64bc59dca2a648f
+X211;B3 anterior derecho;TC y modelo anatómico;22526;44977;09f7cb2dfef3d4dad0db905530d7995c739f673552c52d8735541d99b9ba6194
+X212;B2 posterior derecho;TC y modelo anatómico;12844;25635;f3e032ab1bdf35bcf217dd6b1a0ecbb01799a760745bb20a27e8ec8f2676be03
+X213;Bronquio principal izquierdo;TC y modelo anatómico;10383;20497;d68d43f8416702b5f160ec98e253fdab037a683f455856cf2dea1e2defad2aca
+X214;Lobar inferior izquierdo;TC y modelo anatómico;1366;2543;755ad6f4eb8fc8c8e84f8742b8852cc092f632f4719b5141f49e8b2380442d93
+X215;B6 superior izquierdo;TC y modelo anatómico;17875;35685;1ff0ec0b346c5fee2b995bec9c533102b52f670d4247661fbaca1b4803df2f6b
+X216;Tronco basal izquierdo;TC y modelo anatómico;2079;3925;94b17217c30f9b65498055ad8e34b53d9bafab928ca8f29909a3493a2042e113
+X217;B7+8 basal anteromedial izquierdo;TC y modelo anatómico;12260;24434;7d503fca00e07396ec720b5bb9484a50b9a8564a9cda82defb07743e8de0920b
+X218;B10 basal posterior izquierdo;TC y modelo anatómico;9505;18936;b1d8295ef8c5f3a2a41d22a027140eadbc942d8ebf7e92744f39dd2762fca523
+X219;B9 basal lateral izquierdo;TC y modelo anatómico;11820;23573;57c0e0e2f74e416ad80f97a9dd4b91ecefea03419108fcfb39c0fde000b20221
+X220;Lobar superior izquierdo;TC y modelo anatómico;1610;2976;49631c7b493862a290a1caeed15bc120fde8ecdeb24511dce4f624380225bb55
+X221;B1+2 apicoposterior izquierdo;TC y modelo anatómico;22159;44240;4c4a6cbd9bc866808aef1110232c69c3a41f03df30025ad2800cc52142a17c83
+X222;Bronquio lingular;TC y modelo anatómico;1323;2532;17239905dad70ba5103c924a2a4ce4cba3ec4249797fb30eaf2421de1f15179f
+X223;B4 lingular superior;TC y modelo anatómico;13558;27081;6fff47a2ce1a14edc0e71c08de648fcb47c7e2ba56c4855b5aa1a4d50f859b5d
+X224;B5 lingular inferior;TC y modelo anatómico;13246;26444;50a44e732cc888f632b9456e7675b8b81c4f2ce0c83181bef7344c4f6e7cabb1
+X225;B3 anterior izquierdo;TC y modelo anatómico;15002;29920;e9a91908df2b782230e91d425dc291156c3c33e408955abbd2f1f5b72c7fc701
+X226;B1 apical derecho;TC y modelo anatómico;21767;43468;f0af9a5c7e1fd5746ade68706e9bd6fc82c9cf0e1c123f56947e152642c30768
+X227;B8 basal anterior derecho;TC y modelo anatómico;7855;15662;cf5797a9025939c3ed401fefb35b03a04ae50a2c5b5a2698237d1527ba3865e8
+X228;Cartílagos · Tráquea;Cartílago estimado;5390;10736;19db922912eb9f13ceae9672c9653cb432d7d18236aac2a29d768f6a921e300e
+X229;Cartílagos · Principal derecho;Cartílago estimado;1470;2928;b0befe5affddb02a22e2fbe0b47cb2dedc0dbfedb79141bed4e721014fa9095a
+X230;Cartílagos · Intermedio;Cartílago estimado;1960;3904;99ef1b07874df7802a478adf6730094f23d617dffbe4cce60443f88539486a81
+X231;Cartílagos · Principal izquierdo;Cartílago estimado;5390;10736;c638c26cfa1f46eb2c2ffe2f569e7506ec8532b0862ff4bb6ca26a88785ff238
+X232;Bronquiolo de conducción;Reconstrucción ilustrativa B1;10473;20621;3d7085071ea9005107afe4962f252cf1516e66079d4126d8512084c9eccb8dfc
+X233;Colateral proximal;Reconstrucción ilustrativa B1;15705;31210;05fc687c5d5319134a22b2a64f866553cdc070d7658a488cc4b7073e6879c61a
+X234;Colateral media;Reconstrucción ilustrativa B1;18054;35869;0f6c112c7d8ce1eae4aeecb32e6d5ac11597c3430638508b319310f1572b8643
+X235;Colateral distal;Reconstrucción ilustrativa B1;10280;20427;5f93204564d613efb63311c9a6e6c76c421d520176e5de1e7fcffaafd2b220ab
+X236;Bronquiolo terminal;Reconstrucción ilustrativa B1;5364;10527;37abf2d1cc5a2e8a8bebe43db2746b1ebb140b7690ebd266c8acdb1ba0055bfd
+X237;Bronquiolo respiratorio · inicio;Reconstrucción ilustrativa B1;3643;7093;a89825955faa9716461288e444c5263912d937c3ba6462d474f7688fa36f89bf
+X238;Ramas respiratorias inferiores;Reconstrucción ilustrativa B1;15525;30670;6e16b1c82e201c997305c434d95dde042ffe32d247683c90600143f7e9843385
+X239;Ramas respiratorias superiores;Reconstrucción ilustrativa B1;15005;29602;1aaeab733f232fce2ed5df081aa5ebff092a92b675340493db2e58b2da1075b3
+X240;Conductos alveolares · inferiores anteriores;Reconstrucción ilustrativa B1;47567;94820;f8586acab1a5c775b72bbbeb623f0bc0a89d181bff2cfc09d22777a34af826ee
+X241;Conductos alveolares · inferiores posteriores;Reconstrucción ilustrativa B1;47136;93934;76acbafc78b5c0987336773c8a5d6832681c070ce7f958dcac8408cb52220291
+X242;Conductos alveolares · superiores anteriores;Reconstrucción ilustrativa B1;47050;93786;ea947c9a0c45a48477b2d14d88e2861657a997b999a74f7b36f01a73f4056ce6
+X243;Conductos alveolares · superiores posteriores;Reconstrucción ilustrativa B1;48135;95926;f48ed221af140a2a87ff365e7bff142190fb739d454b2606b11defe46901d84d
+X244;Sacos alveolares · grupo 1;Reconstrucción ilustrativa B1;6081;12059;21f18b18854ea7d7346cc4d7b37268441f3f137a0ce9b07c1f589faf63faf351
+X245;Sacos alveolares · grupo 2;Reconstrucción ilustrativa B1;6013;11916;63aadc31f2d0f9f2a5614a8a8d1e15624b04800adc6b84ef9145e88effdb64e5
+X246;Sacos alveolares · grupo 3;Reconstrucción ilustrativa B1;5323;10538;dfdd7497c708f24e79f3a4966d830a734b74961dbbaf374f6858d6c69b28e83d
+X247;Sacos alveolares · grupo 4;Reconstrucción ilustrativa B1;5670;11221;c6a9644e6526a1173913561c26b16155638bf1826defb6e21305461123b90ed9
+X248;Sacos alveolares · grupo 5;Reconstrucción ilustrativa B1;5164;10232;c264f0f0a9a6dea461b343c938762b504b6d7cf16fae0368c005542b8c4d15a8
+X249;Sacos alveolares · grupo 6;Reconstrucción ilustrativa B1;26551;52760;44e5e65cfd9e63f908225f6d83605a4b31cfc9fc2efc7fa283577c7ed9ac17d1
+X250;Sacos alveolares · grupo 7;Reconstrucción ilustrativa B1;4941;9762;0348bc359bb5ab3ed312521f47a8700b3958acb6aea587f4c42169df3b6a66cf
+X251;Sacos alveolares · grupo 8;Reconstrucción ilustrativa B1;5426;10750;8861cd7e5e799e16ea75a6ee22b5262f223c851ec9b905537908fcd65e82207a
+X252;Alvéolo de referencia;Reconstrucción ilustrativa B1;11137;22031;8bfa30f0d9c423e1b14dd1a11d9e1784e9fae3b2c83e537ab503a6011c8fd101
+X253;Plexo capilar;Red ilustrativa de X252;249976;501673;5b9a717db004da6becf4c383e6b860bf9b56682054647e91e430387464c86686
+X254;Entrada arteriolar;Red ilustrativa de X252;4062;8084;1d27a700cbb4bdc638c2cdce6e64dfcb897817053ff13524801fce8eabc25bf5
+X255;Salida venular;Red ilustrativa de X252;4071;8103;48e0009e490e08eca7bd832d9924e52a09a293bfc2121ad573ab0b2b2003e5e0
+X256;Aurícula derecha;EcoCorazón y angio-TC · ajuste local;295792;590195;1a4865bb331733b6d82809c6c03643b9b574eef29f8d8a2ac9d44c5ee7dfad99
+X257;Vena cava superior;EcoCorazón y angio-TC · ajuste local;95678;189820;800760c4d8fa5dd6af60a4c118ca4f934d23cb8d15ab929733be174275ca8e2e
+X258;Vena cava inferior;EcoCorazón y angio-TC · ajuste local;156035;311240;faa32f14d8ed468544ef208fdd6a1aedb1487314089a2c139cb1b986a6d16298
+X259;Braquiocefálica izquierda;EcoCorazón y angio-TC · ajuste local;32450;64221;3c1275adaec4f0fe1b543a5d6e1e205a6e1bb42eed0774836ec07dc8fb82b25a
+X260;Braquiocefálica derecha;EcoCorazón y angio-TC · ajuste local;32817;65016;90c1548e7a56bc137fb87408c29d96b87c645b5539a0f22d514be315e6298fb3

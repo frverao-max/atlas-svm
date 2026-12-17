@@ -1,0 +1,25 @@
+CAPILARES DE X252  ·  B1 DERECHO
+Simulación de ventilación mecánica    /    16 de diciembre de 2026
+
+Abrir 00 VER CAPILARES.html o pulsar Capilares dentro del recorrido de B1. Para girar, arrastra sobre el modelo. Ajusta la opacidad de la pared y muestra u oculta piezas por separado. En corte permite deslizar un plano perpendicular a la mirada. Seguir acerca la cámara al marcador. La línea dorada se ve a través de la superficie. El tiempo del recorrido es arbitrario.
+
+X252    Superficie del espacio aéreo del alvéolo seleccionado en Vía distal. Se reutilizaron sus 22 031 triángulos en la misma posición.
+X253    Plexo capilar local. Red tridimensional situada por fuera del espacio aéreo.
+X254    Entrada arteriolar violeta.
+X255    Salida venular coral.
+
+En Blender
+La escena 01 presenta las cuatro piezas. Las escenas 02 y 03 muestran una copia continua de los vasos y una curva guía, respectivamente. Para encuadrarlas pulsa Inicio con el puntero sobre la vista 3D. Los formatos de intercambio GLB y glTF conservan las cuatro piezas de la primera escena. Las versiones en Blender de Vía distal y Capilares se guardan por separado. Si editas la pared en un archivo, el otro archivo .blend conserva su versión.
+Abre 05 EDITAR CAPILARES EN VIVO para editar las piezas de la primera escena y ver los cambios en el visor local al volver al modo Objeto. Los identificadores vinculan los visores. La curva, el resto de las piezas y la copia continua no se adaptan automáticamente a la nueva geometría. Al modificar X252 también cambia su vista en el recorrido de B1. Comprueba los empalmes si la editas.
+
+Método
+La red es un modelo ilustrativo ajustado a la curvatura de la pared. Se distribuyeron puntos sobre la malla, se conectaron regiones vecinas y se ajustaron los bucles. Se eligieron diámetros próximos a 6 µm y una mediana de 9,7 µm de distancia entre nodos. Las uniones están redondeadas mediante un campo de distancia. La escala se refiere al modelo. No se usaron mediciones capilares de la angio-TC.
+La red de referencia tiene 937 nodos, 1 385 segmentos y 449 ciclos independientes. La superficie vascular unida tiene 258 034 vértices y 517 860 triángulos, una sola componente y dos caras por arista. No se detectaron vértices al lado del aire en la prueba local con normales de la pared. Esta prueba aproximada no descarta todas las intersecciones.
+
+Alcance
+Los extremos de ambos conductos se han cerrado para examinar la malla local. Queda pendiente conectarlos con los vasos pulmonares mayores. El gradiente representa posición relativa en la red. No predice cambios de oxigenación, flujo sanguíneo o tiempos de tránsito. El punto dorado es una guía. No representa un eritrocito. La barrera alveolocapilar de Unidad sigue siendo una vista independiente. Uso docente.
+
+Lecturas para las proporciones y organización de la red
+Weibel. Lung morphometry, the link between structure and function. https://doi.org/10.1007/s00441-016-2541-4
+Acinar micromechanics in health and lung injury. https://pmc.ncbi.nlm.nih.gov/articles/PMC10070844/
+Analysis of flow resistance in the pulmonary arterial circulation. https://doi.org/10.1152/japplphysiol.00128.2021
